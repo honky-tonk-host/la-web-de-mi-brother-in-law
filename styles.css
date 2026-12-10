@@ -53,4 +53,16 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:2rem}
 .pasos li{counter-increment:paso}
 .pasos li::before{content:counter(paso);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--agua);font-weight:900;margin-bottom:.8rem}
 
-/*
+/* Productos */
+.productos{display:flex;flex-wrap:wrap;gap:1.2rem}
+.producto{position:relative;flex:1 1 230px;border-radius:18px;border-top:6px solid var(--toldo);overflow:hidden;background:var(--blanco)}
+.producto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.producto figcaption{padding:.8rem 1rem 1rem}
+.producto .categoria{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--toldo)}
+.producto h3{font-size:1.1rem;line-height:1.3}
+.producto .info{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;padding:1.5rem;text-align:center;background:#14323fee;color:var(--blanco);opacity:0;transition:opacity .3s}
+.producto .precio{color:var(--toldo);font-weight:900;font-size:1.4rem}
+.producto .info p{font-size:.95rem}
+.producto .boton{padding:.6rem 1.2rem;font-size:.95rem}
+.producto:hover .info,.producto:focus-within .info{opacity:1}
+a.logo{color:inherit;text-decoration:none}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs>
+<linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f0"/><stop offset="1" stop-color="#fde9c4"/></linearGradient>
+<pattern id="malla" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6M0 0V6" stroke="#55707a" stroke-width=".7"/></pattern>
+<pattern id="puntos" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#14323f55"/></pattern>
+<pattern id="azulejo" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#eef3f3"/><path d="M0 0H40M0 0V40" stroke="#d3dfe0" stroke-width="2"/></pattern>
+<pattern id="rayas" width="28" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#e8702a"/><rect x="14" width="14" height="10" fill="#ffffff"/></pattern>
+<pattern id="rayasv" width="10" height="28" patternUnits="userSpaceOnUse"><rect width="10" height="14" fill="#e8702a"/><rect y="14" width="10" height="14" fill="#ffffff"/></pattern>
+<clipPath id="hueco"><rect x="112" y="42" width="176" height="216"/></clipPath>
+</defs><rect width="400" height="300" fill="#f6f2ea"/><rect width="400" height="300" fill="url(#azulejo)"/><rect y="262" width="400" height="38" fill="#cfd8dc"/>
+<path d="M200 20 V60 h-30" fill="none" stroke="#14323f" stroke-width="5"/><rect x="150" y="56" width="30" height="10" rx="4" fill="#14323f"/><rect x="40" y="170" width="320" height="80" rx="20" fill="#ffffff" stroke="#cfd8dc" stroke-width="3"/><rect x="60" y="250" width="14" height="14" fill="#cfd8dc"/><rect x="326" y="250" width="14" height="14" fill="#cfd8dc"/><rect x="220" y="60" width="110" height="112" fill="#bfe3e6" fill-opacity=".6" stroke="#9fb3b8" stroke-width="4"/><rect x="216" y="58" width="6" height="116" fill="#9fb3b8"/></svg>
