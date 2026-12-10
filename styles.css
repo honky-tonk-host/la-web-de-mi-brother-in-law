@@ -27,8 +27,14 @@ h1 em{font-style:normal;color:var(--toldo)}
 .sol{position:absolute;width:70px;height:70px;border-radius:50%;background:#ffc93c;top:18%;right:15%;box-shadow:0 0 50px #ffc93c}
 .colina{position:absolute;width:150%;height:45%;bottom:-12%;left:-25%;border-radius:50%;background:#6a9c6e}
 .persiana{position:absolute;top:0;left:0;width:100%;height:55%;background:repeating-linear-gradient(#e9e4da 0 18px,#b9b2a5 18px 21px);border-bottom:10px solid var(--tinta)}
-.control{display:block;max-width:380px;margin:1rem auto 0;text-align:center;font-weight:600}
-.control input{width:100%;accent-color:var(--toldo)}
+.persiana{transition:height .6s ease}
+.control{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem;max-width:380px;margin:1rem auto 0;border:0;font-weight:600}
+.control legend{width:100%;text-align:center;margin-bottom:.4rem}
+.control label{cursor:pointer}
+.control input{accent-color:var(--toldo)}
+.portada:has(input[value="arriba"]:checked) .persiana{height:8%}
+.portada:has(input[value="media"]:checked) .persiana{height:55%}
+.portada:has(input[value="abajo"]:checked) .persiana{height:100%}
 
 /* Secciones */
 section{padding:5rem 0}
@@ -46,7 +52,20 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:2rem}
 .fijo{left:0}
 .movil{left:50%;transition:left .8s ease}
 .movil::after{content:"";position:absolute;left:14px;top:40%;width:6px;height:70px;border-radius:6px;background:var(--blanco)}
-.ducha[aria-pressed="true"] .movil{left:4%}
+.ducha input{position:absolute;opacity:0;pointer-events:none}
+.ducha:has(input:checked) .movil{left:4%}
+.ducha:has(input:focus-visible){outline:3px solid var(--toldo);outline-offset:4px}
+
+/* Formulario de contacto */
+#contacto form{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:720px;background:var(--blanco);padding:2rem;border-radius:18px;border-top:6px solid var(--toldo);box-shadow:0 15px 35px #14323f1a}
+#contacto label{display:flex;flex-direction:column;gap:.4rem;font-weight:700}
+#contacto label:nth-of-type(3){grid-column:1/-1}
+#contacto input,#contacto select,#contacto textarea{font:inherit;color:inherit;padding:.8rem 1rem;border:2px solid #14323f26;border-radius:10px;background:var(--fondo);font-weight:400}
+#contacto input,#contacto select{height:3.2rem}
+#contacto textarea{resize:vertical;min-height:120px}
+#contacto input:focus,#contacto select:focus,#contacto textarea:focus{outline:none;border-color:var(--toldo);background:var(--blanco)}
+#contacto .boton{grid-column:1/-1;justify-self:start}
+@media (max-width:600px){#contacto form{grid-template-columns:1fr;padding:1.4rem}}
 
 /* Pasos */
 .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;list-style:none;counter-reset:paso}
