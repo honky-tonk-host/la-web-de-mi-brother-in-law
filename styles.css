@@ -66,3 +66,7 @@ h2{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:2rem}
 .producto .boton{padding:.6rem 1.2rem;font-size:.95rem}
 .producto:hover .info,.producto:focus-within .info{opacity:1}
 a.logo{color:inherit;text-decoration:none}
+
+/* Cabecera fija en productos */
+.pagina-productos header{position:fixed;top:0;left:0;right:0;z-index:10;background:var(--fondo);box-shadow:0 0 0 100vmax var(--fondo),0 6px 12px -6px #14323f33;clip-path:inset(0 -100vmax -20px)}
+.pagina-productos main{padding-top:4.5rem}
