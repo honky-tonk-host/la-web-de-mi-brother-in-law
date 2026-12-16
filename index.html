@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Persianas y mamparas Paco</title>
-<meta name="description" content="Instalación y reparación de persianas y mamparas a medida.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persianas Paco: persianas, toldos y mosquiteras a medida</title>
+  <meta name="description" content="Instalación y reparación de persianas, toldos y mosquiteras a medida. Pide presupuesto por WhatsApp o por teléfono.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -22,9 +25,12 @@
 <main>
   <div class="caja portada">
     <div>
-      <h1>Tú decides cuánta <em>luz</em> entra en casa</h1>
-      <p>Persianas y mamparas a medida, instaladas y reparadas por Paco.</p>
-      <a class="boton" href="#contacto">Pide tu presupuesto</a>
+      <h1>Tú decides cuánta luz entra en casa</h1>
+      <p>Persianas, toldos y mosquiteras a medida. Paco los instala y los repara.</p>
+      <div class="acciones">
+        <a class="boton" href="#contacto">Pedir presupuesto</a>
+        <a class="boton boton-secundario" href="productos.html">Ver productos</a>
+      </div>
     </div>
     <div>
       <div class="ventana" aria-hidden="true">
@@ -41,21 +47,62 @@
     </div>
   </div>
 
-  <section id="servicios" class="caja">
-    <h2>¿Qué necesitas?</h2>
-    <div class="tarjetas">
-      <article class="tarjeta"><h3>Persianas nuevas</h3><p>De aluminio o PVC, a la medida de cada ventana.</p></article>
-      <article class="tarjeta"><h3>Reparaciones</h3><p>Cintas rotas, lamas dañadas o persianas atascadas.</p></article>
-      <article class="tarjeta"><h3>Motorización</h3><p>Súbelas y bájalas con un botón o un mando.</p></article>
-      <article class="tarjeta"><h3>Mamparas</h3><p>Correderas, abatibles o fijas, para ducha y bañera.</p></article>
+  <section id="servicios" class="seccion">
+    <div class="caja">
+      <h2>Lo que hacemos</h2>
+      <p class="entradilla">Tres productos, siempre a medida, y la reparación de todos ellos.</p>
+
+      <ul class="servicios">
+        <li class="servicio">
+          <span class="muestra muestra-persiana" aria-hidden="true"></span>
+          <div>
+            <h3>Persianas</h3>
+            <p>De aluminio o PVC, hechas a la medida de cada ventana. Manuales o con motor.</p>
+          </div>
+          <ul>
+            <li>Cambio de cinta rota o desgastada</li>
+            <li>Lamas dobladas y persianas atascadas</li>
+            <li>Motorización con interruptor o mando</li>
+          </ul>
+        </li>
+        <li class="servicio">
+          <span class="muestra muestra-toldo" aria-hidden="true"></span>
+          <div>
+            <h3>Toldos</h3>
+            <p>Para terrazas, balcones y ventanas. Eliges la lona, el color y si lo quieres con motor.</p>
+          </div>
+          <ul>
+            <li>Toldos de brazo extensible y de punto recto</li>
+            <li>Cambio de lona descolorida o rota</li>
+            <li>Ajuste de brazos que ya no recogen bien</li>
+          </ul>
+        </li>
+        <li class="servicio">
+          <span class="muestra muestra-mosquitera" aria-hidden="true"></span>
+          <div>
+            <h3>Mosquiteras</h3>
+            <p>Para ventanas y puertas, sin obra. Dejan pasar el aire y no los mosquitos.</p>
+          </div>
+          <ul>
+            <li>Enrollables, plisadas o fijas</li>
+            <li>Cambio de malla rota</li>
+            <li>Mosquiteras para puertas de terraza</li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="oscuro">
-    <div class="caja dos">
+  <section class="seccion franja-toldo">
+    <div class="caja">
       <div>
-        <h2>Mamparas que encajan al milímetro</h2>
-        <p>Medimos tu baño y te proponemos el cristal y la apertura que mejor aprovechan el espacio. Toca la mampara para abrirla.</p>
+        <h2>Sombra en la terraza cuando la necesitas</h2>
+        <p>Medimos la fachada y te proponemos el toldo que mejor la cubre. Con motor, lo abres y lo recoges con un botón.</p>
+        <button class="boton" id="boton-toldo" type="button" aria-pressed="false" aria-controls="terraza">Extender el toldo</button>
+      </div>
+      <div class="terraza" id="terraza" aria-hidden="true">
+        <span class="sombra"></span>
+        <span class="lona"></span>
       </div>
       <label class="ducha">
         <input type="checkbox" aria-label="Abrir o cerrar la mampara">
@@ -65,13 +112,15 @@
     </div>
   </section>
 
-  <section id="como" class="caja">
-    <h2>Así de fácil</h2>
-    <ol class="pasos">
-      <li><h3>Nos cuentas</h3><p>Escríbenos qué quieres cambiar o reparar.</p></li>
-      <li><h3>Medimos</h3><p>Visitamos tu casa y preparamos el presupuesto.</p></li>
-      <li><h3>Instalamos</h3><p>Acordamos el día y lo dejamos todo funcionando.</p></li>
-    </ol>
+  <section id="como" class="seccion">
+    <div class="caja">
+      <h2>Cómo trabajamos</h2>
+      <ol class="pasos">
+        <li><h3>Nos cuentas</h3><p>Por WhatsApp o por teléfono: qué quieres poner o qué se ha roto. Si puedes, manda una foto.</p></li>
+        <li><h3>Medimos</h3><p>Vamos a tu casa, tomamos medidas y te damos el presupuesto sin compromiso.</p></li>
+        <li><h3>Instalamos</h3><p>Acordamos el día, lo montamos y no nos vamos hasta que funciona.</p></li>
+      </ol>
+    </div>
   </section>
 
   <section id="contacto" class="caja">
