@@ -46,6 +46,7 @@
   <div>
     Hola
   </div>
+
   
   <div class="caja portada">
     <div>
@@ -136,6 +137,11 @@
         <li><h3>Instalamos</h3><p>Acordamos el día, lo montamos y no nos vamos hasta que funciona.</p></li>
       </ol>
     </div>
+  </section>
+
+  <section id="explode">
+    <h3>Celebralo con nosotros! Pulsar el botón Rojo</h3>
+    <button id="celebrar" class="boton" type="button">Celebrar</button>
   </section>
 
   <section id="colaboradores" class="seccion">
@@ -273,5 +279,19 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+<script>
+  const boton = document.querySelector('#celebrar');
+
+  boton.addEventListener('click', () => {
+    if (typeof confetti !== 'function') return;
+    confetti({
+      particleCount: 10000,
+      spread: 1000,
+      colors: ['#1E6A50', '#F3B62F', '#1D2A36'],
+      disableForReducedMotion: true
+    });
+  });
+</script>
 </body>
 </html>
