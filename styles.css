@@ -567,6 +567,8 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .producto .boton { padding: 0.6rem 1.1rem; white-space: nowrap; }
 
 /* ---------- Blog (issue #13) ---------- */
+.blog { max-width: 45rem; }
+
 .indice-blog { list-style: none; margin-bottom: 3rem; border-top: 2px solid var(--tinta); }
 
 .indice-blog li {
@@ -584,7 +586,6 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .indice-blog a:hover { color: var(--toldo); }
 
 .articulo {
-  max-width: 68ch;
   padding-block: 3rem;
   border-top: 1px solid #cfd5d0;
   scroll-margin-top: 1rem;
@@ -669,7 +670,7 @@ h3 { font-size: 1.25rem; font-weight: 700; }
   gap: 2rem;
 }
 
-/* Tarjeta de cada colaborador */
+
 .colaboradores li {
   padding: 1.5rem;
   background: var(--blanco);
@@ -763,6 +764,24 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 
 .horario + .ayuda { margin-top: 1rem; }
 
+#explode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dotted goldenrod;
+  width: 50vw;
+  gap: 1rem;
+  padding: 1rem;
+  margin: 0 auto;
+
+}
+
+#explode button {
+  background-color: red;
+  color: white;
+}
+
 /* ---------- Móvil ---------- */
 @media (max-width: 820px) {
   .portada,
@@ -816,3 +835,36 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 }
 
 
+/* (issue #68)*/
+@media print {
+  /* Fuera lo que solo sirve para navegar por la web */
+  .cabecera,
+  .filtros,
+  .producto .boton {
+    display: none;
+  }
+
+  /* Que cada ficha entera quede en la misma página */
+  .producto {
+    break-inside: avoid;
+  }
+
+  /* El estado se lee sin colores de fondo: texto negro y borde */
+  .estado {
+    background: transparent;
+    color: #000;
+    border-color: #000;
+  }
+  
+  /* El pie también se lee sin fondo oscuro */
+  .pie,
+  .pie a {
+    background: transparent;
+    color: #000;
+  }
+  
+  /* Las muestras de color no se ven sin fondo: fuera en papel */
+  .categoria h2 .muestra {
+    display: none;
+  }
+}
