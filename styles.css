@@ -653,9 +653,12 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 /* ---------- Colaboradores: otros negocios de la familia (issue #36) ---------- */
 
 /* Cuadro de fondo de la sección */
+
+
 .marco-colaboradores {
   background: var(--lona);
   border-radius: 0.5rem;
+  border: 2px solid var(--toldo);
   padding: 2.5rem 1.5rem;
 }
 
@@ -679,6 +682,35 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .colaboradores p { margin-bottom: 1rem; }
 
 .colaboradores a { font-weight: 700; }
+
+.colaboradores li::before {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.colaboradores .lampista {
+  background-color: #eaf4fb;
+  background-image:
+    linear-gradient(#cfe5f3 2px, transparent 2px),
+    linear-gradient(90deg, #cfe5f3 2px, transparent 2px);
+  background-size: 2.5rem 2.5rem;
+  border-top: 6px solid #2b7fb8;
+}
+
+.colaboradores .lampista::before { content: "🔧 🚰 💧" / ""; }
+
+
+.colaboradores .hermanastro {
+    background:
+    radial-gradient(circle at 85% 0%, rgb(243 182 47 / 60%), transparent 55%),
+    linear-gradient(160deg, #2d1b4e, #6b2d73);
+  border-top: 6px solid var(--sol);
+  color: var(--blanco);
+}
+
+.colaboradores .hermanastro::before { content: "🎸 🎤 🎵" / ""; }
 
 /* ---------- Qué incluye la consulta (issue #35) ---------- */
 .info-presupuesto {
@@ -769,6 +801,10 @@ h3 { font-size: 1.25rem; font-weight: 700; }
   .indice-blog li { grid-template-columns: 1fr; gap: 0.2rem; }
 
   .seccion { padding-block: 3.5rem; }
+}
+
+@media (width < 640px) {
+  .colaboradores { grid-template-columns: 1fr; }
 }
 
 /* Si el usuario prefiere menos animaciones, las quitamos */
