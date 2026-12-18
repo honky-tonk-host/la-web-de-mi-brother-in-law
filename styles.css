@@ -567,6 +567,8 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .producto .boton { padding: 0.6rem 1.1rem; white-space: nowrap; }
 
 /* ---------- Blog (issue #13) ---------- */
+.blog { max-width: 45rem; }
+
 .indice-blog { list-style: none; margin-bottom: 3rem; border-top: 2px solid var(--tinta); }
 
 .indice-blog li {
@@ -584,7 +586,6 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .indice-blog a:hover { color: var(--toldo); }
 
 .articulo {
-  max-width: 68ch;
   padding-block: 3rem;
   border-top: 1px solid #cfd5d0;
   scroll-margin-top: 1rem;
